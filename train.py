@@ -19,7 +19,7 @@ FEATURES = [
 
 BEST_CONFIG = {
     "n_estimators": 50,
-    "max_depth": 10,
+    "max_depth": 2,
     "random_state": 42,
 }
 
