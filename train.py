@@ -7,7 +7,7 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_PATH = os.path.join(BASE_DIR, "ai4i2020.csv")
+DATA_PATH = os.path.join(BASE_DIR, "data", "ai4i2020.csv")
 
 FEATURES = [
     "air_temp_k",
